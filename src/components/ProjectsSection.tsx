@@ -26,6 +26,17 @@ const projects = [
   },
   {
     index: "03",
+    category: "Portfolio",
+    year: "2025",
+    title: " Portfolio",
+    description:
+      "A modern and responsive portfolio website built to showcase my projects, skills, and experience as a web developer.",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Redux"],
+    liveLink: "https://personalportfolio-tau-one.vercel.app/",
+    githubLink: "https://github.com/Nafis42/Portfolio",
+  },
+  {
+    index: "04",
     category: "FULLSTACK",
     year: "2025",
     title: " e-Raktkosh",
