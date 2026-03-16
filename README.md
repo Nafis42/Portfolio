@@ -9,7 +9,7 @@ This portfolio highlights my work, technical expertise, and provides a way for r
 ## 🌐 Live Demo
 
 👉 Portfolio Website:  
-https://personalportfolio-tau-one.vercel.app/
+https://portfolio-three-theta-vn0hsywwjt.vercel.app/
 
 ---
 
